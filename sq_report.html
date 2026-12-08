@@ -182,12 +182,12 @@ const SQ_DATA = {
   "calendar_days": 4,
   "business_days": 4,
   "phase": "最終週モード",
-  "generated_at": "2026-12-08 12:20 JST",
+  "generated_at": "2026-12-09 07:15 JST",
   "origin": "JPX 大阪取引所日報 2026-12-07",
   "sources": [
    "JPX 大阪取引所日報 2026-12-07",
    "建玉・清算価格: 大阪取引所日報 siop_dyr_20261207.pdf",
-   "原資産価格・金利: 清算値段 rb20261207.csv（価格の欠け 437 件を補完）",
+   "⚠ 2026-12-07 の清算値段CSVが見つからず、原資産価格・金利は未取得",
    "日経平均: yfinance ^N225（2026-12-07）",
    "参加者別建玉: 20261204_indexfut_oi_by_tp.xlsx（2026-12-04 時点）"
   ],
@@ -283,7 +283,7 @@ const SQ_DATA = {
   },
   {
    "level": "ok",
-   "title": "IV列の健全性: |ivC−ivP|>3pt が 10/152本（7%）",
+   "title": "IV列の健全性: |ivC−ivP|>3pt が 8/106本（8%）",
    "body": "両側でIVが立った行使価格のうち、CALLとPUTのIVが3pt以上ずれている本数。ATM近辺の板は健全で、フォワード・ATM IV・実効デルタ・GEX は信頼してよい。"
   },
   {
@@ -314,8 +314,8 @@ const SQ_DATA = {
     "forward": "59,560"
    },
    {
-    "strike": "55,125",
-    "forward": "59,559"
+    "strike": "55,000",
+    "forward": "59,557"
    }
   ],
   "parity_spread": "115"
@@ -352,15 +352,15 @@ const SQ_DATA = {
   {
    "label": "27-01 ATM IV",
    "prev": "25.56",
-   "today": "29.98",
-   "change": "+4.42",
+   "today": "29.96",
+   "change": "+4.40",
    "note": "期先"
   },
   {
    "label": "26-12 − 27-01 スプレッド",
    "prev": "0.44",
-   "today": "9.76",
-   "change": "+9.32",
+   "today": "9.77",
+   "change": "+9.33",
    "note": "正=バックワーデーション／負=コンタンゴ"
   },
   {
@@ -492,7 +492,7 @@ const SQ_DATA = {
   {
    "label": "IV列健全性（|ivC−ivP|>3pt）",
    "prev": "12/118",
-   "today": "10/152",
+   "today": "8/106",
    "change": "—",
    "note": "板の質"
   },
@@ -1720,8 +1720,8 @@ const SQ_DATA = {
   {
    "id": "cal_spread",
    "metric": "cal_spread",
-   "value": 9.76,
-   "label": "26-12 と 27-01 の ATM IV スプレッド +9.76pt",
+   "value": 9.77,
+   "label": "26-12 と 27-01 の ATM IV スプレッド +9.77pt",
    "rule": "負＝コンタンゴ（期先が高い）。コンタンゴが 2.0pt 超に拡大すればSQ後リスクの織り込みは本物／バックへ戻れば急落局面の一時的な現象。",
    "lo": -2.0,
    "lo_means": "SQ後リスクの織り込みが本物"
@@ -1793,8 +1793,8 @@ const SQ_DATA = {
   {
    "label": "26-12 と 27-01 の ATM IV スプレッド +0.44pt",
    "before": "0.44",
-   "now": "9.76",
-   "diff": "+9.32",
+   "now": "9.77",
+   "diff": "+9.33",
    "verdict": "閾値には未到達",
    "rule": "負＝コンタンゴ（期先が高い）。コンタンゴが 2.0pt 超に拡大すればSQ後リスクの織り込みは本物／バックへ戻れば急落局面の一時的な現象。"
   },
@@ -1824,7 +1824,7 @@ const SQ_DATA = {
   "日経VIが未取得。恐怖ゲージは板由来のRR25・BF25・ATM IVのみで判定している。",
   "参加者別ネット建玉は週次公表で、証券会社単位・売超買超それぞれ上位15社のみ。市場全体の集計ではなく、自己玉と顧客玉も区別できない。",
   "実効デルタの3分解のうち、現値移動要因と時間経過要因は分離していない（合算）。",
-  "IV列の崩壊が 10/152本ある。深いOTMのIV・デルタはその分不確かである。"
+  "IV列の崩壊が 8/106本ある。深いOTMのIV・デルタはその分不確かである。"
  ],
  "participants": {
   "available": true,
@@ -1963,8 +1963,8 @@ const SQ_DATA = {
   "forward": 59560.0,
   "atm_strike": 59500.0,
   "atm_iv": 39.73,
-  "far_atm_iv": 29.98,
-  "cal_spread": 9.76,
+  "far_atm_iv": 29.96,
+  "cal_spread": 9.77,
   "sigma_abs": 2477.0,
   "rr25": 9.58,
   "bf25": 1.55,
@@ -1989,8 +1989,8 @@ const SQ_DATA = {
   "put_oi_total": 264568,
   "nikkei_vi": null,
   "spot_close": 59623.36,
-  "iv_broken": 10,
-  "iv_evaluated": 152,
+  "iv_broken": 8,
+  "iv_evaluated": 106,
   "no_price_call_oi": 0,
   "no_price_put_oi": 0,
   "window_lo": 12500.0,
