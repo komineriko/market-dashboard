@@ -1388,9 +1388,9 @@
  {
   "date": "2026-12-15",
   "forward": 58225.0,
-  "atm_iv": 29.32,
+  "atm_iv": 28.98,
   "rr25": 7.93,
-  "bf25": 0.9,
+  "bf25": 1.24,
   "put25_iv": 34.19,
   "call25_iv": 26.25,
   "gex_at_atm": -401.9,
@@ -1399,8 +1399,8 @@
   "put_effective_delta": 14751.0,
   "max_pain": 60000.0,
   "nikkei_vi": null,
-  "spot_close": 58033.11,
-  "sigma_abs": 4377.0,
+  "spot_close": 58198.21,
+  "sigma_abs": 4327.0,
   "cross_check": 531.0
  }
 ]
