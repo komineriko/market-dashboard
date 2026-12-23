@@ -1474,5 +1474,23 @@
   "spot_close": 61438.76,
   "sigma_abs": 3096.0,
   "cross_check": -494.0
+ },
+ {
+  "date": "2026-12-22",
+  "forward": 60945.0,
+  "atm_iv": 23.69,
+  "rr25": 5.38,
+  "bf25": 0.64,
+  "put25_iv": 27.02,
+  "call25_iv": 21.64,
+  "gex_at_atm": 10.5,
+  "gex_flip": 60903.0,
+  "gex_regime": "ロングガンマ",
+  "put_effective_delta": 9073.0,
+  "max_pain": 60000.0,
+  "nikkei_vi": null,
+  "spot_close": null,
+  "sigma_abs": 3115.0,
+  "cross_check": 16.0
  }
 ]
