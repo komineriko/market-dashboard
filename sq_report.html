@@ -174,54 +174,54 @@ const SQ_DATA = {
  "meta": {
   "title": "SQ予測レポート 日経225オプション 2027年1月限",
   "month": "27-01",
-  "base_date": "2026-12-23",
-  "base_weekday": "水",
+  "base_date": "2026-12-24",
+  "base_weekday": "木",
   "sq_date": "2027-01-08",
   "sq_weekday": "金",
   "is_major_sq": false,
-  "calendar_days": 16,
-  "business_days": 11,
+  "calendar_days": 15,
+  "business_days": 10,
   "phase": "収束モード",
-  "generated_at": "2026-12-25 02:35 JST",
-  "origin": "JPX 大阪取引所日報 2026-12-23",
+  "generated_at": "2026-12-26 02:30 JST",
+  "origin": "JPX 大阪取引所日報 2026-12-24",
   "sources": [
-   "JPX 大阪取引所日報 2026-12-23",
-   "建玉・清算価格: 大阪取引所日報 siop_dyr_20261223.pdf",
-   "⚠ 2026-12-23 の清算値段CSVが見つからず、原資産価格・金利は未取得",
-   "日経平均: yfinance ^N225（2026-12-23）",
+   "JPX 大阪取引所日報 2026-12-24",
+   "建玉・清算価格: 大阪取引所日報 siop_dyr_20261224.pdf",
+   "⚠ 2026-12-24 の清算値段CSVが見つからず、原資産価格・金利は未取得",
+   "日経平均: yfinance ^N225（2026-12-24）",
    "参加者別建玉: 20261218_indexfut_oi_by_tp.xlsx（2026-12-18 時点）"
   ],
   "has_prev": true,
-  "next_board_date": "2026-12-24",
-  "next_board_label": "12/24(木)",
-  "next_update_at": "2026-12-25T20:00:00+09:00",
-  "next_update_label": "12/25(金) 20:00 JST 頃"
+  "next_board_date": "2026-12-25",
+  "next_board_label": "12/25(金)",
+  "next_update_at": "2026-12-28T20:00:00+09:00",
+  "next_update_label": "12/28(月) 20:00 JST 頃"
  },
  "summary": {
   "headline": "値動きが増幅されやすい状態",
   "sub": "ショートガンマ。ディーラーが値動きを打ち消せず、動き出すと勢いがつきやすい",
   "level": "warn",
-  "countdown": "SQまであと 11営業日（2027-01-08）",
+  "countdown": "SQまであと 10営業日（2027-01-08）",
   "points": [
    {
     "label": "相場",
-    "text": "日経平均 60,197円（前日比 -817円・-1.3%）"
+    "text": "日経平均 60,615円（前日比 +419円・+0.7%）"
    },
    {
     "label": "レジーム",
-    "text": "ショートガンマ。Net GEX at ATM -223.6億、GEXフリップ 60,942。現値 F=60,108 はその 834円下＝加速域の内側"
+    "text": "ショートガンマ。Net GEX at ATM -96.0億、GEXフリップ 60,968。現値 F=60,630 はその 338円下＝加速域の内側"
    },
    {
     "label": "分かれ目",
-    "text": "上は 60,942（フリップ回復でロングガンマに戻る）／下は 60,000（PUT壁・名目37.3億・スコア70.3）割れで加速"
+    "text": "上は 60,968（フリップ回復でロングガンマに戻る）／下は 60,000（PUT壁・名目28.8億・スコア67.1）割れで加速"
    },
    {
     "label": "RR25",
-    "text": "+5.38 → +6.23（駆動はPUT側 +2.06）。拡大＝下方警戒の再構築。BF25 +1.42"
+    "text": "+6.23 → +6.32（駆動はCALL側 -1.08）。横ばい。BF25 +0.53"
    },
    {
     "label": "実効デルタ",
-    "text": "9,073 → 11,388（+2,315）。ポジション要因 +501枚／現値移動・時間経過 +1,814枚。本物の積み増し"
+    "text": "11,388 → 9,989（-1,399）。ポジション要因 +92枚／現値移動・時間経過 -1,491枚。現値が戻って効き目が薄れただけ"
    }
   ],
   "levels": [
@@ -234,17 +234,17 @@ const SQ_DATA = {
    },
    {
     "key": "flip",
-    "value": 60942.0,
+    "value": 60968.0,
     "label": "切替ライン",
     "note": "ここより下は増幅、上は収まる",
-    "display": "60,942"
+    "display": "60,968"
    },
    {
     "key": "now",
-    "value": 60108.0,
+    "value": 60630.0,
     "label": "いまここ",
     "note": "現在の水準",
-    "display": "60,108"
+    "display": "60,630"
    },
    {
     "key": "wall_down",
@@ -254,36 +254,36 @@ const SQ_DATA = {
     "display": "60,000"
    }
   ],
-  "flip": 60942.0,
+  "flip": 60968.0,
   "band50": [
-   "56,996",
-   "60,921"
+   "57,657",
+   "60,737"
   ],
-  "disclaimer": "SQ値の予測ではない。9月11日のSQが 56,996〜60,921円 に収まる確率を市場が50%と値付けしている、という意味。この幅は毎日変わる。"
+  "disclaimer": "SQ値の予測ではない。9月11日のSQが 57,657〜60,737円 に収まる確率を市場が50%と値付けしている、という意味。この幅は毎日変わる。"
  },
  "conclusion": {
-  "market_today": "日経平均 60,196.63円（-816.97、-1.34%）。日中は 60,182〜60,904。⚠ 下落・上昇の理由は板データからは判定できないため記載しない。",
-  "direction": "レジームが反転した。ロングガンマ → ショートガンマ。Net GEX at ATM +10.5億 → -223.6億、フリップ 60,942。現値 F=60,108 はフリップの834円下＝既に加速域の内側。ディーラーは下落を増幅する側",
-  "sq_band": "インプライド中心 60,108／50%帯 56,996〜60,921／80%帯 54,622〜61,769。⚠ 手法クロスチェック -507円 で目安超過。帯の信頼度は低い",
-  "battle_range": "上 61,000（名目23.5億・壁スコア86.1）／63,000（名目6.8億・壁スコア59.2） ／ 下 60,000（37.3億・70.3）／53,000（10.6億・60.4）／58,000（23.7億・56.0）",
-  "character": "RR25 +5.38 → +6.23、駆動はPUT側（25dPut IV +2.06）＝真の下方警戒の再構築、BF25 +1.42",
-  "key_observation": "実効デルタは 9,073 → 11,388（+2,315）。そのうち新規ヘッジ（ポジション要因）は +501枚相当にすぎず、残り +1,814 は現値移動と時間経過でもともとあった保険のデルタが立ち上がった分。「積み直した」のではなく「効き始めた」。",
-  "next_branch": "下 60,000（名目37.3億・スコア70.3）。割れると Net GEX は 58,500 で -591.6億、59,000 で -489.7億、59,500 で -375.7億、60,000 で -251.5億 と推移する ／ 上は 60,942（フリップ）── ここを取り返せばロングガンマに戻る"
+  "market_today": "日経平均 60,615.39円（+418.76、+0.70%）。日中は 60,391〜61,036。⚠ 下落・上昇の理由は板データからは判定できないため記載しない。",
+  "direction": "レジームはショートガンマ。Net GEX at ATM -223.6億 → -96.0億、フリップ 60,968。現値 F=60,630 はフリップの338円下＝既に加速域の内側。ディーラーは下落を増幅する側",
+  "sq_band": "インプライド中心 60,630／50%帯 57,657〜60,737／80%帯 54,508〜61,144",
+  "battle_range": "上 61,000（名目28.0億・壁スコア89.1）／62,000（名目14.3億・壁スコア65.7） ／ 下 60,000（28.8億・67.1）／53,000（8.1億・60.1）／58,000（19.8億・59.0）",
+  "character": "RR25 +6.23 → +6.32、駆動はCALL側の低下（25dCall IV -1.08）＝恐怖ではなく上値追いの息切れ、BF25 +0.53",
+  "key_observation": "実効デルタは 11,388 → 9,989（-1,399）。そのうち新規ヘッジ（ポジション要因）は +92枚相当にすぎず、残り -1,491 は現値移動と時間経過でもともとあった保険のデルタが立ち上がった分。「積み直した」のではなく「効き始めた」。",
+  "next_branch": "下 60,000（名目28.8億・スコア67.1）。割れると Net GEX は 59,000 で -516.7億、59,500 で -398.8億、60,000 で -269.7億、60,500 で -132.6億 と推移する ／ 上は 60,968（フリップ）── ここを取り返せばロングガンマに戻る"
  },
  "disclosures": [
   {
-   "level": "warn",
-   "title": "手法クロスチェックが目安（±500円）を超過。SQ帯の信頼度は低い",
-   "body": "プレミアム法 58,891 vs IV法 59,397 で乖離 -507円。価格差分（−ΔC/ΔK）が不安定なため、implied中央値・50%帯・80%帯はいずれも参考程度に留める。"
+   "level": "ok",
+   "title": "手法クロスチェックは目安の範囲内。SQ帯は参考値として使える",
+   "body": "プレミアム法 59,875 vs IV法 59,895、乖離 -20円。"
   },
   {
    "level": "warn",
    "title": "名目金額の前日比は使えない。増減の判断は枚数と実効デルタで行う",
-   "body": "値なし建玉は CALL 0枚／PUT 0枚。さらに現値が -837円 動いたこと自体で、すべてのOTMのプレミアムが機械的に動いている。名目金額は水準の絶対値としてのみ使う。"
+   "body": "値なし建玉は CALL 0枚／PUT 0枚。さらに現値が +522円 動いたこと自体で、すべてのOTMのプレミアムが機械的に動いている。名目金額は水準の絶対値としてのみ使う。"
   },
   {
    "level": "ok",
-   "title": "IV列の健全性: |ivC−ivP|>3pt が 2/73本（3%）",
+   "title": "IV列の健全性: |ivC−ivP|>3pt が 2/71本（3%）",
    "body": "両側でIVが立った行使価格のうち、CALLとPUTのIVが3pt以上ずれている本数。ATM近辺の板は健全で、フォワード・ATM IV・実効デルタ・GEX は信頼してよい。"
   },
   {
@@ -293,109 +293,109 @@ const SQ_DATA = {
   }
  ],
  "sq_band": {
-  "center": "60,108",
-  "sigma": "3,088",
+  "center": "60,630",
+  "sigma": "3,000",
   "band50": [
-   "56,996",
-   "60,921"
+   "57,657",
+   "60,737"
   ],
   "band80": [
-   "54,622",
-   "61,769"
+   "54,508",
+   "61,144"
   ],
-  "median_premium": "58,891",
-  "median_iv": "59,397",
-  "divergence": "-507",
-  "reliable": false,
-  "prob_in_condor": "23.9",
+  "median_premium": "59,875",
+  "median_iv": "59,895",
+  "divergence": "-20",
+  "reliable": true,
+  "prob_in_condor": "19.5",
   "parity": [
    {
-    "strike": "60,750",
-    "forward": "60,105"
+    "strike": "61,125",
+    "forward": "60,630"
    },
    {
-    "strike": "55,500",
-    "forward": "60,111"
+    "strike": "56,000",
+    "forward": "60,625"
    }
   ],
-  "parity_spread": "50"
+  "parity_spread": "60"
  },
  "summary_table": [
   {
    "label": "日経平均終値",
-   "prev": "—",
-   "today": "60,196.63",
-   "change": "—",
+   "prev": "60,196.63",
+   "today": "60,615.39",
+   "change": "+418.76",
    "note": "現物終値"
   },
   {
    "label": "フォワード F",
-   "prev": "60,945",
-   "today": "60,108",
-   "change": "-837",
+   "prev": "60,108",
+   "today": "60,630",
+   "change": "+522",
    "note": "プット・コール・パリティ由来"
   },
   {
    "label": "ATM strike",
-   "prev": "61,000",
-   "today": "60,125",
-   "change": "-875",
+   "prev": "60,125",
+   "today": "60,625",
+   "change": "+500",
    "note": "ATM基準"
   },
   {
    "label": "ATM IV（カーブ補間）",
-   "prev": "23.69",
-   "today": "24.54",
-   "change": "+0.85",
+   "prev": "24.54",
+   "today": "24.41",
+   "change": "-0.13",
    "note": "F でのカーブ補間＝公式値"
   },
   {
    "label": "27-02 ATM IV",
-   "prev": "24.93",
-   "today": "25.49",
-   "change": "+0.56",
+   "prev": "25.49",
+   "today": "25.34",
+   "change": "-0.15",
    "note": "期先"
   },
   {
    "label": "27-01 − 27-02 スプレッド",
-   "prev": "-1.24",
-   "today": "-0.95",
-   "change": "+0.29",
+   "prev": "-0.95",
+   "today": "-0.93",
+   "change": "+0.02",
    "note": "正=バックワーデーション／負=コンタンゴ"
   },
   {
    "label": "CALL OI（共通窓 25,000-100,000）",
-   "prev": "46,492",
-   "today": "47,040",
-   "change": "+548",
+   "prev": "47,050",
+   "today": "47,094",
+   "change": "+44",
    "note": "窓を揃えた前日比"
   },
   {
    "label": "PUT OI（共通窓）",
-   "prev": "76,623",
-   "today": "79,907",
-   "change": "+3,284",
+   "prev": "79,907",
+   "today": "80,142",
+   "change": "+235",
    "note": "窓を揃えた前日比"
   },
   {
    "label": "PCR（枚数・共通窓）",
-   "prev": "1.648",
-   "today": "1.699",
-   "change": "+0.051",
+   "prev": "1.698",
+   "today": "1.702",
+   "change": "+0.003",
    "note": ""
   },
   {
    "label": "CALL重心（枚数加重）",
-   "prev": "66,760",
-   "today": "66,710",
-   "change": "-50",
+   "prev": "66,711",
+   "today": "66,709",
+   "change": "-2",
    "note": ""
   },
   {
    "label": "PUT重心（枚数加重）",
-   "prev": "48,910",
-   "today": "48,834",
-   "change": "-77",
+   "prev": "48,834",
+   "today": "48,843",
+   "change": "+10",
    "note": ""
   },
   {
@@ -403,117 +403,109 @@ const SQ_DATA = {
    "prev": "60,000",
    "today": "60,000",
    "change": "+0",
-   "note": "現値との差 -108円"
+   "note": "現値との差 -630円"
   },
   {
    "label": "max_pain 傾き",
-   "prev": "98.3",
-   "today": "103.0",
-   "change": "+4.7",
+   "prev": "103.0",
+   "today": "104.4",
+   "change": "+1.4",
    "note": "5%割れで引力は無視可"
   },
   {
    "label": "Net GEX at ATM（億円）",
-   "prev": "10.5",
-   "today": "-223.6",
-   "change": "-234.1",
+   "prev": "-223.6",
+   "today": "-96.0",
+   "change": "+127.6",
    "note": "符号反転＝レジーム転換"
   },
   {
    "label": "GEXフリップ",
-   "prev": "60,903",
-   "today": "60,942",
-   "change": "+39",
+   "prev": "60,942",
+   "today": "60,968",
+   "change": "+26",
    "note": "現値がこの下ならショートガンマ"
   },
   {
    "label": "GEXレジーム",
-   "prev": "ロングガンマ",
+   "prev": "ショートガンマ",
    "today": "ショートガンマ",
-   "change": "反転",
+   "change": "—",
    "note": "ショートガンマ＝トレンド加速・オーバーシュート傾向"
   },
   {
    "label": "1σ（残期間）",
-   "prev": "3,115",
-   "today": "3,088",
-   "change": "-27",
-   "note": "残16暦日"
+   "prev": "3,088",
+   "today": "3,000",
+   "change": "-88",
+   "note": "残15暦日"
   },
   {
    "label": "RR25（25dP − 25dC）",
-   "prev": "5.38",
-   "today": "6.23",
-   "change": "+0.85",
+   "prev": "6.23",
+   "today": "6.32",
+   "change": "+0.09",
    "note": "+6.0 超でパニック域／+4.0 割れで正常化"
   },
   {
    "label": "BF25",
-   "prev": "0.64",
-   "today": "1.42",
-   "change": "+0.78",
+   "prev": "1.42",
+   "today": "0.53",
+   "change": "-0.89",
    "note": "両テールの持ち上がり"
   },
   {
    "label": "PUTブック実効デルタ（枚）",
-   "prev": "9,073",
-   "today": "11,388",
-   "change": "+2,315",
+   "prev": "11,388",
+   "today": "9,989",
+   "change": "-1,399",
    "note": "判定はポジション要因で行う（§2-4）"
   },
   {
    "label": "PUTブック理論プレミアム（億円）",
-   "prev": "291.1",
-   "today": "374.4",
-   "change": "+83.3",
+   "prev": "374.4",
+   "today": "312.1",
+   "change": "-62.3",
    "note": "現値移動の寄与が大きい"
   },
   {
    "label": "PUTブック ベガ（億円/1pt）",
-   "prev": "12.17",
-   "today": "13.56",
-   "change": "+1.39",
+   "prev": "13.56",
+   "today": "12.06",
+   "change": "-1.50",
    "note": ""
   },
   {
    "label": "20円未満PUTの建玉",
-   "prev": "14,059",
-   "today": "15,159",
-   "change": "+1,100",
-   "note": "当日 19%＝ゴミ玉比率"
+   "prev": "15,159",
+   "today": "18,488",
+   "change": "+3,329",
+   "note": "当日 23%＝ゴミ玉比率"
   },
   {
    "label": "捕捉窓",
    "prev": "25,000–100,000",
    "today": "25,000–100,000",
-   "change": "共通窓 25,000–100,000（215本）",
+   "change": "共通窓 25,000–100,000（216本）",
    "note": "窓が動くと限月別合計の前日比は使えない"
   },
   {
    "label": "IV列健全性（|ivC−ivP|>3pt）",
-   "prev": "1/72",
-   "today": "2/73",
+   "prev": "2/73",
+   "today": "2/71",
    "change": "—",
    "note": "板の質"
   },
   {
    "label": "手法クロスチェック乖離",
-   "prev": "16",
-   "today": "-507",
-   "change": "-523",
+   "prev": "-507",
+   "today": "-20",
+   "change": "+487",
    "note": "±500円 以内でSQ帯を判断に使える"
   }
  ],
  "skew": {
   "rr_history": [
-   {
-    "date": "2026-12-21",
-    "rr25": "+5.45",
-    "bf25": "+0.94",
-    "atm_iv": "22.68",
-    "put25_iv": "26.34",
-    "call25_iv": "20.90"
-   },
    {
     "date": "2026-12-22",
     "rr25": "+5.38",
@@ -529,490 +521,462 @@ const SQ_DATA = {
     "atm_iv": "24.54",
     "put25_iv": "29.08",
     "call25_iv": "22.85"
+   },
+   {
+    "date": "2026-12-24",
+    "rr25": "+6.32",
+    "bf25": "+0.53",
+    "atm_iv": "24.41",
+    "put25_iv": "28.09",
+    "call25_iv": "21.77"
    }
   ],
   "moneyness": [
    {
     "m": "1.05",
-    "iv": "22.04",
-    "strike": "63,113"
+    "iv": "20.82",
+    "strike": "63,662"
    },
    {
     "m": "1.02",
-    "iv": "23.45",
-    "strike": "61,310"
+    "iv": "22.01",
+    "strike": "61,843"
    },
    {
     "m": "1.00",
-    "iv": "24.54",
-    "strike": "60,108"
+    "iv": "24.41",
+    "strike": "60,630"
    },
    {
     "m": "0.98",
-    "iv": "26.45",
-    "strike": "58,906"
+    "iv": "25.99",
+    "strike": "59,417"
    },
    {
     "m": "0.95",
-    "iv": "30.80",
-    "strike": "57,103"
+    "iv": "29.10",
+    "strike": "57,598"
    },
    {
     "m": "0.92",
-    "iv": "34.41",
-    "strike": "55,299"
+    "iv": "34.22",
+    "strike": "55,780"
    },
    {
     "m": "0.90",
-    "iv": "37.46",
-    "strike": "54,097"
+    "iv": "37.22",
+    "strike": "54,567"
    },
    {
     "m": "0.85",
-    "iv": "45.94",
-    "strike": "51,092"
+    "iv": "45.58",
+    "strike": "51,536"
    },
    {
     "m": "0.80",
-    "iv": "55.40",
-    "strike": "48,086"
+    "iv": "54.99",
+    "strike": "48,504"
    },
    {
     "m": "0.75",
-    "iv": "64.47",
-    "strike": "45,081"
+    "iv": "64.33",
+    "strike": "45,472"
    }
   ],
   "delta": [
    {
     "label": "put25d",
-    "strike": "57,797",
-    "iv": "29.08"
+    "strike": "58,440",
+    "iv": "28.09"
    },
    {
     "label": "put15d",
-    "strike": "56,143",
-    "iv": "32.51"
+    "strike": "56,896",
+    "iv": "31.21"
    },
    {
     "label": "put10d",
-    "strike": "54,703",
-    "iv": "36.19"
+    "strike": "55,545",
+    "iv": "34.67"
    },
    {
     "label": "put5d",
-    "strike": "52,032",
-    "iv": "43.08"
+    "strike": "52,992",
+    "iv": "41.44"
    },
    {
     "label": "call25d",
-    "strike": "62,150",
-    "iv": "22.85"
+    "strike": "62,523",
+    "iv": "21.77"
    },
    {
     "label": "call10d",
-    "strike": "63,833",
-    "iv": "22.01"
+    "strike": "64,124",
+    "iv": "21.21"
    }
   ]
  },
  "put_book": {
   "summary": {
-   "oi": "79,907",
-   "effective_delta": "11,388",
-   "vega_oku": "13.56",
-   "premium_oku": "374.4",
-   "junk_oi": "15,159",
-   "junk_ratio": "19%"
+   "oi": "80,142",
+   "effective_delta": "9,989",
+   "vega_oku": "12.06",
+   "premium_oku": "312.1",
+   "junk_oi": "18,488",
+   "junk_ratio": "23%"
   },
   "decomposition": {
-   "total": "+2,315",
-   "position": "+501",
-   "spot_and_time": "+1,814",
+   "total": "-1,399",
+   "position": "+92",
+   "spot_and_time": "-1,491",
    "verdict": "大半は現値移動で既存玉が立ち上がった分＝『効き始めた』",
-   "is_real_build": true,
+   "is_real_build": false,
    "rows": [
     {
-     "strike": "60,000",
-     "prev": "2,517",
-     "today": "2,768",
-     "diff": "+251",
-     "delta": "-0.476",
-     "contribution": "+119"
-    },
-    {
-     "strike": "59,250",
-     "prev": "8",
-     "today": "283",
-     "diff": "+275",
-     "delta": "-0.385",
-     "contribution": "+106"
-    },
-    {
      "strike": "58,000",
-     "prev": "2,328",
-     "today": "2,686",
-     "diff": "+358",
-     "delta": "-0.263",
-     "contribution": "+94"
+     "prev": "2,686",
+     "today": "3,071",
+     "diff": "+385",
+     "delta": "-0.215",
+     "contribution": "+83"
     },
     {
-     "strike": "57,750",
-     "prev": "63",
-     "today": "222",
-     "diff": "+159",
-     "delta": "-0.246",
-     "contribution": "+39"
-    },
-    {
-     "strike": "58,500",
-     "prev": "158",
-     "today": "257",
-     "diff": "+99",
-     "delta": "-0.308",
-     "contribution": "+30"
-    },
-    {
-     "strike": "59,500",
-     "prev": "854",
-     "today": "915",
-     "diff": "+61",
-     "delta": "-0.414",
-     "contribution": "+25"
-    },
-    {
-     "strike": "61,000",
-     "prev": "812",
-     "today": "852",
-     "diff": "+40",
-     "delta": "-0.605",
-     "contribution": "+24"
-    },
-    {
-     "strike": "57,000",
-     "prev": "1,914",
-     "today": "1,994",
-     "diff": "+80",
-     "delta": "-0.194",
+     "strike": "57,500",
+     "prev": "2,269",
+     "today": "2,355",
+     "diff": "+86",
+     "delta": "-0.181",
      "contribution": "+16"
     },
     {
-     "strike": "55,000",
-     "prev": "2,527",
-     "today": "2,647",
-     "diff": "+120",
-     "delta": "-0.107",
-     "contribution": "+13"
+     "strike": "58,375",
+     "prev": "2",
+     "today": "49",
+     "diff": "+47",
+     "delta": "-0.246",
+     "contribution": "+12"
     },
     {
      "strike": "52,000",
-     "prev": "2,317",
-     "today": "2,526",
-     "diff": "+209",
-     "delta": "-0.050",
-     "contribution": "+10"
-    },
-    {
-     "strike": "50,000",
-     "prev": "4,376",
-     "today": "4,663",
-     "diff": "+287",
-     "delta": "-0.033",
-     "contribution": "+9"
-    },
-    {
-     "strike": "56,000",
-     "prev": "1,229",
-     "today": "1,176",
-     "diff": "-53",
-     "delta": "-0.142",
-     "contribution": "-7"
-    },
-    {
-     "strike": "60,500",
-     "prev": "360",
-     "today": "371",
-     "diff": "+11",
-     "delta": "-0.540",
-     "contribution": "+6"
+     "prev": "2,526",
+     "today": "2,310",
+     "diff": "-216",
+     "delta": "-0.039",
+     "contribution": "-9"
     },
     {
      "strike": "54,500",
-     "prev": "465",
-     "today": "505",
-     "diff": "+40",
-     "delta": "-0.093",
-     "contribution": "+4"
+     "prev": "505",
+     "today": "402",
+     "diff": "-103",
+     "delta": "-0.073",
+     "contribution": "-8"
+    },
+    {
+     "strike": "50,000",
+     "prev": "4,663",
+     "today": "4,418",
+     "diff": "-245",
+     "delta": "-0.026",
+     "contribution": "-6"
+    },
+    {
+     "strike": "58,500",
+     "prev": "257",
+     "today": "282",
+     "diff": "+25",
+     "delta": "-0.254",
+     "contribution": "+6"
+    },
+    {
+     "strike": "60,000",
+     "prev": "2,768",
+     "today": "2,754",
+     "diff": "-14",
+     "delta": "-0.408",
+     "contribution": "-6"
+    },
+    {
+     "strike": "61,000",
+     "prev": "852",
+     "today": "854",
+     "diff": "+2",
+     "delta": "-0.542",
+     "contribution": "+1"
+    },
+    {
+     "strike": "59,500",
+     "prev": "915",
+     "today": "912",
+     "diff": "-3",
+     "delta": "-0.350",
+     "contribution": "-1"
+    },
+    {
+     "strike": "51,000",
+     "prev": "753",
+     "today": "782",
+     "diff": "+29",
+     "delta": "-0.032",
+     "contribution": "+1"
+    },
+    {
+     "strike": "56,500",
+     "prev": "604",
+     "today": "611",
+     "diff": "+7",
+     "delta": "-0.131",
+     "contribution": "+1"
+    },
+    {
+     "strike": "63,000",
+     "prev": "100",
+     "today": "101",
+     "diff": "+1",
+     "delta": "-0.802",
+     "contribution": "+1"
+    },
+    {
+     "strike": "56,000",
+     "prev": "1,176",
+     "today": "1,169",
+     "diff": "-7",
+     "delta": "-0.113",
+     "contribution": "-1"
     }
    ]
   },
   "buckets": [
    {
     "label": "ATM−5%",
-    "oi": "17,312",
-    "effective_delta": "7,438",
-    "share": "74.1%"
+    "oi": "15,836",
+    "effective_delta": "6,648",
+    "share": "72.8%"
    },
    {
     "label": "−5〜−10%",
-    "oi": "8,740",
-    "effective_delta": "1,237",
-    "share": "12.3%"
+    "oi": "10,684",
+    "effective_delta": "1,392",
+    "share": "15.2%"
    },
    {
     "label": "−10〜−20%",
-    "oi": "21,512",
-    "effective_delta": "1,114",
-    "share": "11.1%"
+    "oi": "20,968",
+    "effective_delta": "893",
+    "share": "9.8%"
    },
    {
     "label": "−20%以遠",
-    "oi": "30,972",
-    "effective_delta": "247",
-    "share": "2.5%"
+    "oi": "31,785",
+    "effective_delta": "198",
+    "share": "2.2%"
    }
   ]
  },
  "oi_compare": {
   "available": true,
-  "window": "25,000–100,000（215本）",
+  "window": "25,000–100,000（216本）",
   "totals": [
    {
     "label": "CALL 合計",
-    "prev": "46,492",
-    "today": "47,040",
-    "change": "+548",
+    "prev": "47,050",
+    "today": "47,094",
+    "change": "+44",
     "note": ""
    },
    {
     "label": "PUT 合計",
-    "prev": "76,623",
-    "today": "79,907",
-    "change": "+3,284",
+    "prev": "79,907",
+    "today": "80,142",
+    "change": "+235",
     "note": ""
    },
    {
     "label": "PCR（枚数）",
-    "prev": "1.648",
-    "today": "1.699",
-    "change": "+0.051",
+    "prev": "1.698",
+    "today": "1.702",
+    "change": "+0.003",
     "note": ""
    },
    {
     "label": "CALL 重心（枚数加重）",
-    "prev": "66,760",
-    "today": "66,710",
-    "change": "-50",
+    "prev": "66,711",
+    "today": "66,709",
+    "change": "-2",
     "note": ""
    },
    {
     "label": "PUT 重心（枚数加重）",
-    "prev": "48,910",
-    "today": "48,834",
-    "change": "-77",
+    "prev": "48,834",
+    "today": "48,843",
+    "change": "+10",
     "note": ""
    },
    {
     "label": "PUT テール（≤60,000）",
-    "prev": "70,798",
-    "today": "74,035",
-    "change": "+3,237",
+    "prev": "74,035",
+    "today": "74,268",
+    "change": "+233",
     "note": ""
    },
    {
     "label": "PUT テール（≤53,000）",
-    "prev": "47,671",
-    "today": "49,457",
-    "change": "+1,786",
+    "prev": "49,457",
+    "today": "49,256",
+    "change": "-201",
     "note": ""
    }
   ],
   "call_changes": [
    {
+    "strike": "62,000",
+    "prev": "1,548",
+    "today": "1,694",
+    "diff": "+146"
+   },
+   {
     "strike": "65,000",
-    "prev": "2,636",
-    "today": "3,201",
-    "diff": "+565"
-   },
-   {
-    "strike": "64,000",
-    "prev": "1,769",
-    "today": "1,646",
-    "diff": "-123"
-   },
-   {
-    "strike": "71,500",
-    "prev": "259",
-    "today": "102",
-    "diff": "-157"
+    "prev": "3,201",
+    "today": "2,961",
+    "diff": "-240"
    }
   ],
   "put_changes": [
    {
-    "strike": "30,000",
-    "prev": "3,034",
-    "today": "4,108",
-    "diff": "+1,074"
-   },
-   {
     "strike": "58,000",
-    "prev": "2,328",
-    "today": "2,686",
-    "diff": "+358"
+    "prev": "2,686",
+    "today": "3,071",
+    "diff": "+385"
    },
    {
-    "strike": "50,000",
-    "prev": "4,376",
-    "today": "4,663",
-    "diff": "+287"
-   },
-   {
-    "strike": "59,250",
-    "prev": "8",
-    "today": "283",
-    "diff": "+275"
-   },
-   {
-    "strike": "60,000",
-    "prev": "2,517",
-    "today": "2,768",
-    "diff": "+251"
+    "strike": "54,500",
+    "prev": "505",
+    "today": "402",
+    "diff": "-103"
    },
    {
     "strike": "52,000",
-    "prev": "2,317",
-    "today": "2,526",
-    "diff": "+209"
+    "prev": "2,526",
+    "today": "2,310",
+    "diff": "-216"
    },
    {
-    "strike": "57,750",
-    "prev": "63",
-    "today": "222",
-    "diff": "+159"
-   },
-   {
-    "strike": "55,000",
-    "prev": "2,527",
-    "today": "2,647",
-    "diff": "+120"
-   },
-   {
-    "strike": "44,000",
-    "prev": "2,237",
-    "today": "2,337",
-    "diff": "+100"
+    "strike": "50,000",
+    "prev": "4,663",
+    "today": "4,418",
+    "diff": "-245"
    }
   ],
   "bucket_call": [
    {
-    "center": "62,500",
-    "prev": "639",
-    "today": "707",
-    "diff": "+68"
+    "center": "62,000",
+    "prev": "2,328",
+    "today": "2,536",
+    "diff": "+208"
    },
    {
-    "center": "62,000",
-    "prev": "2,263",
-    "today": "2,328",
-    "diff": "+65"
+    "center": "62,500",
+    "prev": "707",
+    "today": "771",
+    "diff": "+64"
    },
    {
     "center": "63,000",
-    "prev": "2,835",
-    "today": "2,890",
-    "diff": "+55"
-   },
-   {
-    "center": "61,000",
-    "prev": "2,751",
-    "today": "2,778",
-    "diff": "+27"
-   },
-   {
-    "center": "61,500",
-    "prev": "1,728",
-    "today": "1,742",
-    "diff": "+14"
-   },
-   {
-    "center": "63,500",
-    "prev": "413",
-    "today": "420",
-    "diff": "+7"
-   },
-   {
-    "center": "57,000",
-    "prev": "7",
-    "today": "9",
-    "diff": "+2"
+    "prev": "2,890",
+    "today": "2,912",
+    "diff": "+22"
    },
    {
     "center": "60,500",
-    "prev": "1,123",
-    "today": "1,125",
-    "diff": "+2"
+    "prev": "1,125",
+    "today": "1,135",
+    "diff": "+10"
    },
    {
-    "center": "57,500",
-    "prev": "73",
-    "today": "73",
+    "center": "61,000",
+    "prev": "2,778",
+    "today": "2,788",
+    "diff": "+10"
+   },
+   {
+    "center": "63,500",
+    "prev": "420",
+    "today": "424",
+    "diff": "+4"
+   },
+   {
+    "center": "59,000",
+    "prev": "2,107",
+    "today": "2,107",
     "diff": "+0"
+   },
+   {
+    "center": "59,500",
+    "prev": "810",
+    "today": "810",
+    "diff": "+0"
+   },
+   {
+    "center": "57,000",
+    "prev": "9",
+    "today": "8",
+    "diff": "-1"
    }
   ],
   "bucket_put": [
    {
     "center": "58,000",
-    "prev": "3,454",
-    "today": "3,971",
-    "diff": "+517"
-   },
-   {
-    "center": "59,500",
-    "prev": "966",
-    "today": "1,302",
-    "diff": "+336"
-   },
-   {
-    "center": "59,000",
-    "prev": "2,161",
-    "today": "2,442",
-    "diff": "+281"
-   },
-   {
-    "center": "60,000",
-    "prev": "2,841",
-    "today": "3,092",
-    "diff": "+251"
+    "prev": "3,971",
+    "today": "4,405",
+    "diff": "+434"
    },
    {
     "center": "57,500",
-    "prev": "2,504",
-    "today": "2,677",
-    "diff": "+173"
+    "prev": "2,677",
+    "today": "2,761",
+    "diff": "+84"
    },
    {
     "center": "58,500",
-    "prev": "1,508",
-    "today": "1,608",
-    "diff": "+100"
-   },
-   {
-    "center": "57,000",
-    "prev": "2,673",
-    "today": "2,752",
-    "diff": "+79"
+    "prev": "1,608",
+    "today": "1,682",
+    "diff": "+74"
    },
    {
     "center": "61,000",
-    "prev": "1,262",
-    "today": "1,302",
-    "diff": "+40"
+    "prev": "1,302",
+    "today": "1,304",
+    "diff": "+2"
    },
    {
-    "center": "60,500",
-    "prev": "1,081",
-    "today": "1,092",
-    "diff": "+11"
+    "center": "63,000",
+    "prev": "228",
+    "today": "229",
+    "diff": "+1"
+   },
+   {
+    "center": "57,000",
+    "prev": "2,752",
+    "today": "2,752",
+    "diff": "+0"
+   },
+   {
+    "center": "61,500",
+    "prev": "834",
+    "today": "834",
+    "diff": "+0"
+   },
+   {
+    "center": "62,000",
+    "prev": "1,011",
+    "today": "1,011",
+    "diff": "+0"
+   },
+   {
+    "center": "62,500",
+    "prev": "271",
+    "today": "271",
+    "diff": "+0"
    }
   ]
  },
@@ -1028,9 +992,9 @@ const SQ_DATA = {
   },
   "floor": {
    "strike": "50,000",
-   "net": "-11,989"
+   "net": "-12,181"
   },
-  "forward": "60,108",
+  "forward": "60,630",
   "upper": [
    {
     "strike": "70,000",
@@ -1038,61 +1002,61 @@ const SQ_DATA = {
    },
    {
     "strike": "65,000",
-    "net": "+4,586"
+    "net": "+4,347"
    },
    {
     "strike": "66,000",
-    "net": "+4,087"
+    "net": "+4,077"
    },
    {
     "strike": "75,000",
-    "net": "+4,056"
+    "net": "+4,059"
    },
    {
     "strike": "67,000",
-    "net": "+3,917"
+    "net": "+4,019"
    }
   ],
   "lower": [
    {
     "strike": "50,000",
-    "net": "-11,989"
+    "net": "-12,181"
    },
    {
     "strike": "53,000",
-    "net": "-8,498"
+    "net": "-8,499"
    },
    {
     "strike": "45,000",
-    "net": "-8,333"
-   },
-   {
-    "strike": "30,000",
-    "net": "-7,275"
+    "net": "-8,353"
    },
    {
     "strike": "58,000",
-    "net": "-6,817"
+    "net": "-7,228"
+   },
+   {
+    "strike": "30,000",
+    "net": "-7,134"
    }
   ],
   "per_month": [
    {
     "month": "27-01",
-    "call": "47,050",
-    "put": "79,907",
-    "pcr": "1.698"
+    "call": "47,096",
+    "put": "80,142",
+    "pcr": "1.702"
    },
    {
     "month": "27-02",
-    "call": "8,488",
-    "put": "25,009",
-    "pcr": "2.946"
+    "call": "8,816",
+    "put": "25,984",
+    "pcr": "2.947"
    },
    {
     "month": "27-03",
-    "call": "47,307",
-    "put": "71,136",
-    "pcr": "1.504"
+    "call": "47,754",
+    "put": "73,658",
+    "pcr": "1.542"
    }
   ]
  },
@@ -1100,89 +1064,89 @@ const SQ_DATA = {
   "upper": [
    {
     "strike": "61,000",
-    "oi": "2,778",
-    "price": "825",
-    "nominal_oku": "23.5",
-    "score": "86.1"
-   },
-   {
-    "strike": "63,000",
-    "oi": "2,890",
-    "price": "231",
-    "nominal_oku": "6.8",
-    "score": "59.2"
+    "oi": "2,788",
+    "price": "970",
+    "nominal_oku": "28.0",
+    "score": "89.1"
    },
    {
     "strike": "62,000",
-    "oi": "2,328",
-    "price": "450",
-    "nominal_oku": "10.9",
-    "score": "59.1"
+    "oi": "2,536",
+    "price": "550",
+    "nominal_oku": "14.3",
+    "score": "65.7"
    },
    {
-    "strike": "65,000",
-    "oi": "3,299",
-    "price": "55",
-    "nominal_oku": "1.8",
-    "score": "55.3"
+    "strike": "63,000",
+    "oi": "2,912",
+    "price": "289",
+    "nominal_oku": "8.5",
+    "score": "61.4"
    },
    {
     "strike": "61,500",
-    "oi": "1,742",
-    "price": "610",
-    "nominal_oku": "10.2",
-    "score": "51.5"
+    "oi": "1,703",
+    "price": "740",
+    "nominal_oku": "12.1",
+    "score": "53.2"
+   },
+   {
+    "strike": "65,000",
+    "oi": "3,060",
+    "price": "66",
+    "nominal_oku": "2.0",
+    "score": "52.3"
    },
    {
     "strike": "70,000",
-    "oi": "3,365",
-    "price": "2",
+    "oi": "3,369",
+    "price": "3",
     "nominal_oku": "0.1",
-    "score": "50.8"
+    "score": "51.0"
    }
   ],
   "lower": [
    {
     "strike": "60,000",
-    "oi": "3,092",
-    "price": "1,200",
-    "nominal_oku": "37.3",
-    "score": "70.3"
+    "oi": "3,078",
+    "price": "930",
+    "nominal_oku": "28.8",
+    "score": "67.1"
    },
    {
     "strike": "53,000",
-    "oi": "7,365",
-    "price": "143",
-    "nominal_oku": "10.6",
-    "score": "60.4"
+    "oi": "7,367",
+    "price": "110",
+    "nominal_oku": "8.1",
+    "score": "60.1"
    },
    {
     "strike": "58,000",
-    "oi": "3,971",
-    "price": "585",
-    "nominal_oku": "23.7",
-    "score": "56.0"
+    "oi": "4,405",
+    "price": "445",
+    "nominal_oku": "19.8",
+    "score": "59.0"
    },
    {
     "strike": "59,000",
-    "oi": "2,442",
-    "price": "830",
-    "nominal_oku": "20.3",
-    "score": "46.8"
+    "oi": "2,440",
+    "price": "640",
+    "nominal_oku": "15.6",
+    "score": "44.5"
+   },
+   {
+    "strike": "60,500",
+    "oi": "1,091",
+    "price": "1,105",
+    "nominal_oku": "12.3",
+    "score": "39.4"
    },
    {
     "strike": "57,500",
-    "oi": "2,677",
-    "price": "500",
-    "nominal_oku": "13.5",
-    "score": "37.4"
-   },
-   {
-    "strike": "50,000",
-    "oi": "4,723",
-    "price": "82",
-    "nominal_oku": "3.9",
-    "score": "35.9"
+    "oi": "2,761",
+    "price": "370",
+    "nominal_oku": "10.3",
+    "score": "36.5"
    }
   ],
   "condor": {
@@ -1193,391 +1157,391 @@ const SQ_DATA = {
   "pins": [
    {
     "strike": "60,000",
-    "nominal_oku": "58.1",
-    "oi": "4,647"
+    "nominal_oku": "54.6",
+    "oi": "4,624"
    },
    {
     "strike": "59,000",
-    "nominal_oku": "43.4",
-    "oi": "3,230"
+    "nominal_oku": "44.3",
+    "oi": "3,228"
    },
    {
     "strike": "58,000",
-    "nominal_oku": "42.2",
-    "oi": "3,664"
+    "nominal_oku": "43.4",
+    "oi": "4,039"
    },
    {
     "strike": "61,000",
-    "nominal_oku": "31.1",
-    "oi": "2,878"
+    "nominal_oku": "31.2",
+    "oi": "2,890"
    }
   ],
   "gex_profile": [
    {
-    "level": "54,000",
-    "gex": "-899.6",
-    "is_flip": false
-   },
-   {
     "level": "54,500",
-    "gex": "-910.0",
+    "gex": "-918.4",
     "is_flip": false
    },
    {
     "level": "55,000",
-    "gex": "-912.4",
+    "gex": "-925.2",
     "is_flip": false
    },
    {
     "level": "55,500",
-    "gex": "-905.3",
+    "gex": "-922.6",
     "is_flip": false
    },
    {
     "level": "56,000",
-    "gex": "-887.1",
+    "gex": "-908.8",
     "is_flip": false
    },
    {
     "level": "56,500",
-    "gex": "-856.4",
+    "gex": "-881.9",
     "is_flip": false
    },
    {
     "level": "57,000",
-    "gex": "-812.1",
+    "gex": "-840.5",
     "is_flip": false
    },
    {
     "level": "57,500",
-    "gex": "-753.4",
+    "gex": "-783.6",
     "is_flip": false
    },
    {
     "level": "58,000",
-    "gex": "-679.8",
+    "gex": "-710.4",
     "is_flip": false
    },
    {
     "level": "58,500",
-    "gex": "-591.6",
+    "gex": "-621.2",
     "is_flip": false
    },
    {
     "level": "59,000",
-    "gex": "-489.7",
+    "gex": "-516.7",
     "is_flip": false
    },
    {
     "level": "59,500",
-    "gex": "-375.7",
+    "gex": "-398.8",
     "is_flip": false
    },
    {
     "level": "60,000",
-    "gex": "-251.5",
+    "gex": "-269.7",
     "is_flip": false
    },
    {
     "level": "60,500",
-    "gex": "-120.0",
+    "gex": "-132.6",
     "is_flip": false
    },
    {
     "level": "61,000",
-    "gex": "+15.8",
+    "gex": "+9.2",
     "is_flip": false
    },
    {
     "level": "61,500",
-    "gex": "+152.6",
+    "gex": "+151.9",
     "is_flip": false
    },
    {
     "level": "62,000",
-    "gex": "+287.2",
+    "gex": "+291.8",
     "is_flip": false
    },
    {
     "level": "62,500",
-    "gex": "+416.6",
+    "gex": "+425.8",
     "is_flip": false
    },
    {
     "level": "63,000",
-    "gex": "+538.0",
+    "gex": "+550.8",
     "is_flip": false
    },
    {
     "level": "63,500",
-    "gex": "+649.1",
+    "gex": "+664.6",
     "is_flip": false
    },
    {
     "level": "64,000",
-    "gex": "+748.4",
+    "gex": "+765.6",
     "is_flip": false
    },
    {
     "level": "64,500",
-    "gex": "+834.7",
+    "gex": "+852.8",
     "is_flip": false
    },
    {
     "level": "65,000",
-    "gex": "+907.5",
+    "gex": "+925.8",
     "is_flip": false
    },
    {
     "level": "65,500",
-    "gex": "+966.6",
+    "gex": "+984.6",
     "is_flip": false
    },
    {
     "level": "66,000",
-    "gex": "+1,012.5",
+    "gex": "+1,029.7",
+    "is_flip": false
+   },
+   {
+    "level": "66,500",
+    "gex": "+1,061.7",
     "is_flip": false
    }
   ],
-  "gex_flip": "60,942",
+  "gex_flip": "60,968",
   "gex_regime": "ショートガンマ",
   "max_pain": {
    "strike": "60,000",
-   "payout_oku": "247.2",
-   "slope": "103.0%",
+   "payout_oku": "246.6",
+   "slope": "104.4%",
    "negligible": false
   }
  },
  "deep_put": [
   {
-   "strike": "61,500",
-   "prev": "307",
-   "today": "305",
-   "diff": "-2",
-   "price": "1,980",
+   "strike": "62,000",
+   "prev": "473",
+   "today": "473",
+   "diff": "+0",
+   "price": "1,920",
    "moneyness": "1.023",
-   "delta": "-0.673",
-   "contribution": "-1"
-  },
-  {
-   "strike": "61,000",
-   "prev": "812",
-   "today": "852",
-   "diff": "+40",
-   "price": "1,685",
-   "moneyness": "1.015",
-   "delta": "-0.605",
-   "contribution": "+24"
-  },
-  {
-   "strike": "60,500",
-   "prev": "360",
-   "today": "371",
-   "diff": "+11",
-   "price": "1,420",
-   "moneyness": "1.007",
-   "delta": "-0.540",
-   "contribution": "+6"
-  },
-  {
-   "strike": "60,000",
-   "prev": "2,517",
-   "today": "2,768",
-   "diff": "+251",
-   "price": "1,200",
-   "moneyness": "0.998",
-   "delta": "-0.476",
-   "contribution": "+119"
-  },
-  {
-   "strike": "59,500",
-   "prev": "854",
-   "today": "915",
-   "diff": "+61",
-   "price": "985",
-   "moneyness": "0.990",
-   "delta": "-0.414",
-   "contribution": "+25"
-  },
-  {
-   "strike": "59,000",
-   "prev": "1,765",
-   "today": "1,770",
-   "diff": "+5",
-   "price": "830",
-   "moneyness": "0.982",
-   "delta": "-0.358",
-   "contribution": "+2"
-  },
-  {
-   "strike": "58,500",
-   "prev": "158",
-   "today": "257",
-   "diff": "+99",
-   "price": "700",
-   "moneyness": "0.973",
-   "delta": "-0.308",
-   "contribution": "+30"
-  },
-  {
-   "strike": "58,000",
-   "prev": "2,328",
-   "today": "2,686",
-   "diff": "+358",
-   "price": "585",
-   "moneyness": "0.965",
-   "delta": "-0.263",
-   "contribution": "+94"
-  },
-  {
-   "strike": "57,500",
-   "prev": "2,255",
-   "today": "2,269",
-   "diff": "+14",
-   "price": "500",
-   "moneyness": "0.957",
-   "delta": "-0.226",
-   "contribution": "+3"
-  },
-  {
-   "strike": "57,000",
-   "prev": "1,914",
-   "today": "1,994",
-   "diff": "+80",
-   "price": "425",
-   "moneyness": "0.948",
-   "delta": "-0.194",
-   "contribution": "+16"
-  },
-  {
-   "strike": "56,500",
-   "prev": "602",
-   "today": "604",
-   "diff": "+2",
-   "price": "365",
-   "moneyness": "0.940",
-   "delta": "-0.167",
+   "delta": "-0.682",
    "contribution": "+0"
   },
   {
-   "strike": "56,000",
-   "prev": "1,229",
-   "today": "1,176",
-   "diff": "-53",
-   "price": "305",
+   "strike": "61,500",
+   "prev": "305",
+   "today": "305",
+   "diff": "+0",
+   "price": "1,610",
+   "moneyness": "1.014",
+   "delta": "-0.613",
+   "contribution": "+0"
+  },
+  {
+   "strike": "61,000",
+   "prev": "852",
+   "today": "854",
+   "diff": "+2",
+   "price": "1,340",
+   "moneyness": "1.006",
+   "delta": "-0.542",
+   "contribution": "+1"
+  },
+  {
+   "strike": "60,500",
+   "prev": "371",
+   "today": "370",
+   "diff": "-1",
+   "price": "1,105",
+   "moneyness": "0.998",
+   "delta": "-0.473",
+   "contribution": "+0"
+  },
+  {
+   "strike": "60,000",
+   "prev": "2,768",
+   "today": "2,754",
+   "diff": "-14",
+   "price": "930",
+   "moneyness": "0.990",
+   "delta": "-0.408",
+   "contribution": "-6"
+  },
+  {
+   "strike": "59,500",
+   "prev": "915",
+   "today": "912",
+   "diff": "-3",
+   "price": "770",
+   "moneyness": "0.981",
+   "delta": "-0.350",
+   "contribution": "-1"
+  },
+  {
+   "strike": "59,000",
+   "prev": "1,770",
+   "today": "1,768",
+   "diff": "-2",
+   "price": "640",
+   "moneyness": "0.973",
+   "delta": "-0.298",
+   "contribution": "-1"
+  },
+  {
+   "strike": "58,500",
+   "prev": "257",
+   "today": "282",
+   "diff": "+25",
+   "price": "535",
+   "moneyness": "0.965",
+   "delta": "-0.254",
+   "contribution": "+6"
+  },
+  {
+   "strike": "58,000",
+   "prev": "2,686",
+   "today": "3,071",
+   "diff": "+385",
+   "price": "445",
+   "moneyness": "0.957",
+   "delta": "-0.215",
+   "contribution": "+83"
+  },
+  {
+   "strike": "57,500",
+   "prev": "2,269",
+   "today": "2,355",
+   "diff": "+86",
+   "price": "370",
+   "moneyness": "0.948",
+   "delta": "-0.181",
+   "contribution": "+16"
+  },
+  {
+   "strike": "57,000",
+   "prev": "1,994",
+   "today": "1,996",
+   "diff": "+2",
+   "price": "315",
+   "moneyness": "0.940",
+   "delta": "-0.155",
+   "contribution": "+0"
+  },
+  {
+   "strike": "56,500",
+   "prev": "604",
+   "today": "611",
+   "diff": "+7",
+   "price": "265",
    "moneyness": "0.932",
-   "delta": "-0.142",
-   "contribution": "-7"
+   "delta": "-0.131",
+   "contribution": "+1"
+  },
+  {
+   "strike": "56,000",
+   "prev": "1,176",
+   "today": "1,169",
+   "diff": "-7",
+   "price": "230",
+   "moneyness": "0.924",
+   "delta": "-0.113",
+   "contribution": "-1"
   },
   {
    "strike": "55,500",
-   "prev": "391",
-   "today": "395",
-   "diff": "+4",
-   "price": "269",
-   "moneyness": "0.923",
-   "delta": "-0.123",
+   "prev": "395",
+   "today": "396",
+   "diff": "+1",
+   "price": "199",
+   "moneyness": "0.915",
+   "delta": "-0.097",
    "contribution": "+0"
   },
   {
    "strike": "55,000",
-   "prev": "2,527",
-   "today": "2,647",
-   "diff": "+120",
-   "price": "233",
-   "moneyness": "0.915",
-   "delta": "-0.107",
-   "contribution": "+13"
+   "prev": "2,647",
+   "today": "2,651",
+   "diff": "+4",
+   "price": "176",
+   "moneyness": "0.907",
+   "delta": "-0.085",
+   "contribution": "+0"
   },
   {
    "strike": "54,500",
-   "prev": "465",
-   "today": "505",
-   "diff": "+40",
-   "price": "205",
-   "moneyness": "0.907",
-   "delta": "-0.093",
-   "contribution": "+4"
+   "prev": "505",
+   "today": "402",
+   "diff": "-103",
+   "price": "153",
+   "moneyness": "0.899",
+   "delta": "-0.073",
+   "contribution": "-8"
   },
   {
    "strike": "54,000",
-   "prev": "2,137",
-   "today": "2,168",
-   "diff": "+31",
-   "price": "180",
-   "moneyness": "0.898",
-   "delta": "-0.081",
-   "contribution": "+3"
+   "prev": "2,168",
+   "today": "2,177",
+   "diff": "+9",
+   "price": "135",
+   "moneyness": "0.891",
+   "delta": "-0.064",
+   "contribution": "+1"
   },
   {
    "strike": "53,500",
-   "prev": "593",
-   "today": "598",
-   "diff": "+5",
-   "price": "157",
-   "moneyness": "0.890",
-   "delta": "-0.070",
+   "prev": "598",
+   "today": "594",
+   "diff": "-4",
+   "price": "121",
+   "moneyness": "0.882",
+   "delta": "-0.056",
    "contribution": "+0"
   },
   {
    "strike": "53,000",
-   "prev": "6,997",
-   "today": "6,996",
-   "diff": "-1",
-   "price": "143",
-   "moneyness": "0.882",
-   "delta": "-0.063",
+   "prev": "6,996",
+   "today": "6,998",
+   "diff": "+2",
+   "price": "110",
+   "moneyness": "0.874",
+   "delta": "-0.050",
    "contribution": "+0"
   },
   {
    "strike": "52,500",
-   "prev": "613",
-   "today": "615",
-   "diff": "+2",
-   "price": "128",
-   "moneyness": "0.873",
-   "delta": "-0.055",
+   "prev": "615",
+   "today": "616",
+   "diff": "+1",
+   "price": "98",
+   "moneyness": "0.866",
+   "delta": "-0.044",
    "contribution": "+0"
   },
   {
    "strike": "52,000",
-   "prev": "2,317",
-   "today": "2,526",
-   "diff": "+209",
-   "price": "116",
-   "moneyness": "0.865",
-   "delta": "-0.050",
-   "contribution": "+10"
+   "prev": "2,526",
+   "today": "2,310",
+   "diff": "-216",
+   "price": "89",
+   "moneyness": "0.858",
+   "delta": "-0.039",
+   "contribution": "-9"
   },
   {
    "strike": "51,500",
-   "prev": "130",
-   "today": "154",
-   "diff": "+24",
-   "price": "106",
-   "moneyness": "0.857",
-   "delta": "-0.044",
-   "contribution": "+1"
+   "prev": "154",
+   "today": "152",
+   "diff": "-2",
+   "price": "81",
+   "moneyness": "0.849",
+   "delta": "-0.035",
+   "contribution": "+0"
   },
   {
    "strike": "51,000",
-   "prev": "706",
-   "today": "753",
-   "diff": "+47",
-   "price": "97",
-   "moneyness": "0.848",
-   "delta": "-0.040",
-   "contribution": "+2"
-  },
-  {
-   "strike": "50,500",
-   "prev": "374",
-   "today": "378",
-   "diff": "+4",
-   "price": "88",
-   "moneyness": "0.840",
-   "delta": "-0.036",
-   "contribution": "+0"
+   "prev": "753",
+   "today": "782",
+   "diff": "+29",
+   "price": "74",
+   "moneyness": "0.841",
+   "delta": "-0.032",
+   "contribution": "+1"
   }
  ],
  "events": [
@@ -1592,32 +1556,32 @@ const SQ_DATA = {
   {
    "id": "gex_flip",
    "metric": "gex_flip",
-   "value": 60942.0,
+   "value": 60968.0,
    "star": true,
-   "label": "GEXフリップ 60,942 と現値の位置関係（最優先）",
-   "rule": "現値 F=60,108 はフリップの 834円下。回復すればロングガンマに戻り押し目吸収が復活、割れば加速する。フリップとの距離が ±300円 以内の間は方向はどちらにも転びうる。"
+   "label": "GEXフリップ 60,968 と現値の位置関係（最優先）",
+   "rule": "現値 F=60,630 はフリップの 338円下。回復すればロングガンマに戻り押し目吸収が復活、割れば加速する。フリップとの距離が ±300円 以内の間は方向はどちらにも転びうる。"
   },
   {
    "id": "gex_at_atm",
    "metric": "gex_at_atm",
-   "value": -223.6,
-   "label": "Net GEX at ATM -223.6億円",
+   "value": -96.0,
+   "label": "Net GEX at ATM -96.0億円",
    "rule": "符号が反転すればレジーム転換。ゼロ近傍はどちらにも振れやすい。"
   },
   {
    "id": "put_effective_delta",
    "metric": "put_effective_delta",
-   "value": 11388.0,
+   "value": 9989.0,
    "star": true,
-   "label": "PUTブック実効デルタ 11,388枚",
-   "rule": "判定はポジション要因で行う。本日は +501枚相当。翌日も必ず3分解し、ポジション要因が +500枚超なら本物の積み増し、マイナスなら『相場が戻って自動的に減っただけ』と区別する。"
+   "label": "PUTブック実効デルタ 9,989枚",
+   "rule": "判定はポジション要因で行う。本日は +92枚相当。翌日も必ず3分解し、ポジション要因が +500枚超なら本物の積み増し、マイナスなら『相場が戻って自動的に減っただけ』と区別する。"
   },
   {
    "id": "rr25",
    "metric": "rr25",
-   "value": 6.23,
+   "value": 6.32,
    "star": true,
-   "label": "RR25 +6.23 の駆動側（25dP 29.08／25dC 22.85）",
+   "label": "RR25 +6.32 の駆動側（25dP 28.09／25dC 21.77）",
    "rule": "PUT側が下がって縮小＝恐怖の後退（本物）／CALL側が上がって縮小＝上値追いの再開。+6.0 超に拡大したらパニック域、+4.0 割れで正常化。",
    "hi": 6.0,
    "hi_means": "パニック域",
@@ -1627,27 +1591,27 @@ const SQ_DATA = {
   {
    "id": "upper_wall_oi",
    "metric": "wall_oi_call_61000",
-   "value": 2778,
+   "value": 2788,
    "star": true,
-   "label": "上値の蓋 61,000 帯の建玉（±375円で 2,778枚）",
-   "rule": "枚数で見る。名目金額は現値との距離で機械的に動くため閾値には使わない。3,195枚超で蓋の強化／2,361枚割れで蓋が外れた。",
-   "hi": 3194.7,
+   "label": "上値の蓋 61,000 帯の建玉（±375円で 2,788枚）",
+   "rule": "枚数で見る。名目金額は現値との距離で機械的に動くため閾値には使わない。3,206枚超で蓋の強化／2,370枚割れで蓋が外れた。",
+   "hi": 3206.2,
    "hi_means": "蓋の強化",
-   "lo": 2361.2999999999997,
+   "lo": 2369.7999999999997,
    "lo_means": "蓋が外れた"
   },
   {
    "id": "lower_wall_oi",
    "metric": "wall_oi_put_60000",
-   "value": 3092,
-   "label": "下値の主戦場 60,000（建玉 3,092枚・名目37.3億・スコア70.3）",
+   "value": 3078,
+   "label": "下値の主戦場 60,000（建玉 3,078枚・名目28.8億・スコア67.1）",
    "rule": "さらに積み増されれば防衛の意思／減れば防衛の放棄。"
   },
   {
    "id": "cal_spread",
    "metric": "cal_spread",
-   "value": -0.95,
-   "label": "27-01 と 27-02 の ATM IV スプレッド -0.95pt",
+   "value": -0.93,
+   "label": "27-01 と 27-02 の ATM IV スプレッド -0.93pt",
    "rule": "負＝コンタンゴ（期先が高い）。コンタンゴが 2.0pt 超に拡大すればSQ後リスクの織り込みは本物／バックへ戻れば急落局面の一時的な現象。",
    "lo": -2.0,
    "lo_means": "SQ後リスクの織り込みが本物"
@@ -1655,107 +1619,106 @@ const SQ_DATA = {
   {
    "id": "cross_check",
    "metric": "cross_check",
-   "value": -507.0,
-   "label": "手法クロスチェックの乖離 -507円",
+   "value": -20.0,
+   "label": "手法クロスチェックの乖離 -20円",
    "rule": "±500円 以内に戻るまで、SQ帯・implied中央値を判断に使わない。"
   },
   {
    "id": "max_pain_slope",
    "metric": "max_pain_slope",
-   "value": 103.0,
-   "label": "max_pain 60,000 の傾き 103.0%",
+   "value": 104.4,
+   "label": "max_pain 60,000 の傾き 104.4%",
    "rule": "5%割れなら引力は無視可。上昇すれば引力が復活。"
   }
  ],
  "answer_check": [
   {
-   "label": "GEXフリップ 60,903 と現値の位置関係（最優先）",
-   "before": "60,903.00",
-   "now": "60,942.00",
-   "diff": "+39.00",
+   "label": "GEXフリップ 60,942 と現値の位置関係（最優先）",
+   "before": "60,942.00",
+   "now": "60,968.00",
+   "diff": "+26.00",
    "verdict": "閾値には未到達",
-   "rule": "現値 F=60,945 はフリップの 42円上。回復すればロングガンマに戻り押し目吸収が復活、割れば加速する。フリップとの距離が ±300円 以内の間は方向はどちらにも転びうる。"
+   "rule": "現値 F=60,108 はフリップの 834円下。回復すればロングガンマに戻り押し目吸収が復活、割れば加速する。フリップとの距離が ±300円 以内の間は方向はどちらにも転びうる。"
   },
   {
-   "label": "Net GEX at ATM +10.5億円",
-   "before": "10.50",
-   "now": "-223.60",
-   "diff": "-234.10",
-   "verdict": "★符号が反転（＋→−）",
+   "label": "Net GEX at ATM -223.6億円",
+   "before": "-223.60",
+   "now": "-96.00",
+   "diff": "+127.60",
+   "verdict": "閾値には未到達",
    "rule": "符号が反転すればレジーム転換。ゼロ近傍はどちらにも振れやすい。"
   },
   {
-   "label": "PUTブック実効デルタ 9,073枚",
-   "before": "9,073.00",
-   "now": "11,388.00",
-   "diff": "+2,315.00",
+   "label": "PUTブック実効デルタ 11,388枚",
+   "before": "11,388.00",
+   "now": "9,989.00",
+   "diff": "-1,399.00",
    "verdict": "閾値には未到達",
-   "rule": "判定はポジション要因で行う。本日は +438枚相当。翌日も必ず3分解し、ポジション要因が +500枚超なら本物の積み増し、マイナスなら『相場が戻って自動的に減っただけ』と区別する。"
+   "rule": "判定はポジション要因で行う。本日は +501枚相当。翌日も必ず3分解し、ポジション要因が +500枚超なら本物の積み増し、マイナスなら『相場が戻って自動的に減っただけ』と区別する。"
   },
   {
-   "label": "RR25 +5.38 の駆動側（25dP 27.02／25dC 21.64）",
-   "before": "5.38",
-   "now": "6.23",
-   "diff": "+0.85",
+   "label": "RR25 +6.23 の駆動側（25dP 29.08／25dC 22.85）",
+   "before": "6.23",
+   "now": "6.32",
+   "diff": "+0.09",
    "verdict": "閾値 6.00 を超過 → パニック域",
    "rule": "PUT側が下がって縮小＝恐怖の後退（本物）／CALL側が上がって縮小＝上値追いの再開。+6.0 超に拡大したらパニック域、+4.0 割れで正常化。"
   },
   {
-   "label": "上値の蓋 61,000 帯の建玉（±375円で 2,751枚）",
-   "before": "2,751.00",
-   "now": "2,778.00",
-   "diff": "+27.00",
+   "label": "上値の蓋 61,000 帯の建玉（±375円で 2,778枚）",
+   "before": "2,778.00",
+   "now": "2,788.00",
+   "diff": "+10.00",
    "verdict": "閾値には未到達",
-   "rule": "枚数で見る。名目金額は現値との距離で機械的に動くため閾値には使わない。3,164枚超で蓋の強化／2,338枚割れで蓋が外れた。"
+   "rule": "枚数で見る。名目金額は現値との距離で機械的に動くため閾値には使わない。3,195枚超で蓋の強化／2,361枚割れで蓋が外れた。"
   },
   {
-   "label": "下値の主戦場 60,000（建玉 2,841枚・名目25.2億・スコア64.0）",
-   "before": "2,841.00",
-   "now": "3,092.00",
-   "diff": "+251.00",
+   "label": "下値の主戦場 60,000（建玉 3,092枚・名目37.3億・スコア70.3）",
+   "before": "3,092.00",
+   "now": "3,078.00",
+   "diff": "-14.00",
    "verdict": "閾値には未到達",
    "rule": "さらに積み増されれば防衛の意思／減れば防衛の放棄。"
   },
   {
-   "label": "27-01 と 27-02 の ATM IV スプレッド -1.24pt",
-   "before": "-1.24",
-   "now": "-0.95",
-   "diff": "+0.29",
+   "label": "27-01 と 27-02 の ATM IV スプレッド -0.95pt",
+   "before": "-0.95",
+   "now": "-0.93",
+   "diff": "+0.02",
    "verdict": "閾値には未到達",
    "rule": "負＝コンタンゴ（期先が高い）。コンタンゴが 2.0pt 超に拡大すればSQ後リスクの織り込みは本物／バックへ戻れば急落局面の一時的な現象。"
   },
   {
-   "label": "手法クロスチェックの乖離 +16円",
-   "before": "16.00",
-   "now": "-507.00",
-   "diff": "-523.00",
-   "verdict": "★符号が反転（＋→−）",
+   "label": "手法クロスチェックの乖離 -507円",
+   "before": "-507.00",
+   "now": "-20.00",
+   "diff": "+487.00",
+   "verdict": "閾値には未到達",
    "rule": "±500円 以内に戻るまで、SQ帯・implied中央値を判断に使わない。"
   },
   {
-   "label": "max_pain 60,000 の傾き 98.3%",
-   "before": "98.30",
-   "now": "103.00",
-   "diff": "+4.70",
+   "label": "max_pain 60,000 の傾き 103.0%",
+   "before": "103.00",
+   "now": "104.40",
+   "diff": "+1.40",
    "verdict": "閾値には未到達",
    "rule": "5%割れなら引力は無視可。上昇すれば引力が復活。"
   }
  ],
  "limits": [
-  "残11営業日でのSQ値予測は原理的に不可能。中心点 60,108 は参考値であって予測ではない。",
+  "残10営業日でのSQ値予測は原理的に不可能。中心点 60,630 は参考値であって予測ではない。",
   "Net GEX は「ディーラー = +CALL建玉 − PUT建玉」の慣例仮定に依存する。仮定が崩れる局面では符号が反転しうる。",
   "壁スコアは建玉・名目金額・現値からの近さを合成した独自の相対指標で、絶対的な意味を持たない。同じ日の中での序列としてのみ使う。",
   "IVは清算値段からの逆算値。板が薄い行使価格では解が不安定になる。",
-  "手法クロスチェックが目安（±500円）を超えており、SQ帯の信頼度が低い。",
   "日経VIが未取得。恐怖ゲージは板由来のRR25・BF25・ATM IVのみで判定している。",
   "参加者別ネット建玉は週次公表で、証券会社単位・売超買超それぞれ上位15社のみ。市場全体の集計ではなく、自己玉と顧客玉も区別できない。",
   "実効デルタの3分解のうち、現値移動要因と時間経過要因は分離していない（合算）。",
-  "IV列の崩壊が 2/73本ある。深いOTMのIV・デルタはその分不確かである。"
+  "IV列の崩壊が 2/71本ある。深いOTMのIV・デルタはその分不確かである。"
  ],
  "participants": {
   "available": true,
   "as_of": "2026-12-18",
-  "lag_days": 5,
+  "lag_days": 6,
   "origin": "20261218_indexfut_oi_by_tp.xlsx",
   "months": [
    "27-01",
@@ -1887,43 +1850,43 @@ const SQ_DATA = {
   "stale": true
  },
  "metrics": {
-  "forward": 60108.0,
-  "atm_strike": 60125.0,
-  "atm_iv": 24.54,
-  "far_atm_iv": 25.49,
-  "cal_spread": -0.95,
-  "sigma_abs": 3088.0,
-  "rr25": 6.23,
-  "bf25": 1.42,
-  "put25_iv": 29.08,
-  "call25_iv": 22.85,
-  "gex_at_atm": -223.6,
-  "gex_flip": 60942.0,
+  "forward": 60630.0,
+  "atm_strike": 60625.0,
+  "atm_iv": 24.41,
+  "far_atm_iv": 25.34,
+  "cal_spread": -0.93,
+  "sigma_abs": 3000.0,
+  "rr25": 6.32,
+  "bf25": 0.53,
+  "put25_iv": 28.09,
+  "call25_iv": 21.77,
+  "gex_at_atm": -96.0,
+  "gex_flip": 60968.0,
   "gex_regime": "ショートガンマ",
-  "put_effective_delta": 11388.0,
-  "put_premium_oku": 374.4,
-  "put_vega_oku": 13.56,
-  "put_junk_oi": 15159,
-  "put_junk_ratio": 19.0,
+  "put_effective_delta": 9989.0,
+  "put_premium_oku": 312.1,
+  "put_vega_oku": 12.06,
+  "put_junk_oi": 18488,
+  "put_junk_ratio": 23.1,
   "max_pain": 60000.0,
-  "max_pain_slope": 103.0,
+  "max_pain_slope": 104.4,
   "condor_lower": 60000.0,
   "condor_upper": 61000.0,
   "condor_width": 1000.0,
-  "cross_check": -507.0,
-  "prob_in_condor": 23.9,
-  "call_oi_total": 47050,
-  "put_oi_total": 79907,
+  "cross_check": -20.0,
+  "prob_in_condor": 19.5,
+  "call_oi_total": 47096,
+  "put_oi_total": 80142,
   "nikkei_vi": null,
-  "spot_close": 60196.63,
+  "spot_close": 60615.39,
   "iv_broken": 2,
-  "iv_evaluated": 73,
+  "iv_evaluated": 71,
   "no_price_call_oi": 0,
   "no_price_put_oi": 0,
   "window_lo": 25000.0,
   "window_hi": 100000.0,
-  "strike_count": 205,
-  "strike_count_listed": 216
+  "strike_count": 206,
+  "strike_count_listed": 217
  }
 };
 /* ===AUTO_UPDATE_DATA_END=== */
